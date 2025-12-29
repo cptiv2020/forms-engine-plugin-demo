@@ -1,3 +1,19 @@
+# forked version
+
+## To start:
+```bash
+docker compose up --build -d
+```
+
+## Set your example service:
+* go to **.services** folder
+* modify existing file for example [demo.json](/.services/demo.json)
+* open page app with the name of service [http://localhost:3000/demo](http://localhost:3000/demo)
+* **important** if you open the page it will be cached, so after changing demo file, restart your app
+
+<br>
+<br>
+
 # forms-engine-plugin-example-ui
 
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=DEFRA_forms-engine-plugin-example-ui&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=DEFRA_forms-engine-plugin-example-ui)
@@ -6,26 +22,31 @@
 
 Core delivery platform Node.js Frontend Template.
 
-- [Requirements](#requirements)
-  - [Node.js](#nodejs)
-- [Server-side Caching](#server-side-caching)
-- [Redis](#redis)
-- [Local Development](#local-development)
-  - [Setup](#setup)
-  - [Development](#development)
-  - [Production](#production)
-  - [Npm scripts](#npm-scripts)
-  - [Update dependencies](#update-dependencies)
-  - [Formatting](#formatting)
-    - [Windows prettier issue](#windows-prettier-issue)
-- [Docker](#docker)
-  - [Development image](#development-image)
-  - [Production image](#production-image)
-  - [Docker Compose](#docker-compose)
-  - [Dependabot](#dependabot)
-  - [SonarCloud](#sonarcloud)
-- [Licence](#licence)
-  - [About the licence](#about-the-licence)
+- [forked version](#forked-version)
+  - [To start:](#to-start)
+  - [Set your example service:](#set-your-example-service)
+- [forms-engine-plugin-example-ui](#forms-engine-plugin-example-ui)
+  - [Requirements](#requirements)
+    - [Node.js](#nodejs)
+  - [Server-side Caching](#server-side-caching)
+  - [Redis](#redis)
+  - [Proxy](#proxy)
+  - [Local Development](#local-development)
+    - [Setup](#setup)
+    - [Development](#development)
+    - [Production](#production)
+    - [Npm scripts](#npm-scripts)
+    - [Update dependencies](#update-dependencies)
+    - [Formatting](#formatting)
+      - [Windows prettier issue](#windows-prettier-issue)
+  - [Docker](#docker)
+    - [Development image](#development-image)
+    - [Production image](#production-image)
+    - [Docker Compose](#docker-compose)
+    - [Dependabot](#dependabot)
+    - [SonarCloud](#sonarcloud)
+  - [Licence](#licence)
+    - [About the licence](#about-the-licence)
 
 ## Requirements
 
